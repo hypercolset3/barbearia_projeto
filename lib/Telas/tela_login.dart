@@ -20,9 +20,9 @@ class TelaLogin extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
-          children: [
+          children: [ 
             
-            // Ícone da Tesoura com um fundo circular sutil
+            // Ícone da Tesoura
             Container(
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
@@ -56,7 +56,7 @@ class TelaLogin extends StatelessWidget {
             
             const SizedBox(height: 50),
 
-            // Campo de E-mail
+            //  E-mail
             TextField(
               style: const TextStyle(color: Colors.white),
               decoration: InputDecoration(
@@ -119,7 +119,7 @@ class TelaLogin extends StatelessWidget {
               height: 55,
               child: ElevatedButton(
                 onPressed: () {
-                  // Aqui você pode colocar o Navigator para ir para a Tela Principal
+                  // usando o navigator
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFFD4AF37), // Botão Dourado

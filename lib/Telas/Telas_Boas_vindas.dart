@@ -16,7 +16,7 @@ class TelasBoasVindas extends StatelessWidget {
             height: double.infinity,
             decoration: const BoxDecoration(
               image: DecorationImage(
-                image: NetworkImage('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1000&auto=format&fit=crop'),
+                image: AssetImage("assets/imagem de fundo.jpg"),
                 fit: BoxFit.cover,
               ),
             ),

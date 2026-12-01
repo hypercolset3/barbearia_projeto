@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-import 'Teladecadastro.dart';
-
 class Telaprincipal extends StatefulWidget {
   const Telaprincipal({super.key});
 
